@@ -1,0 +1,13 @@
+def main():
+    l,b=get_values()
+    area=Caluclate_area(l,b)
+    display(area)
+def get_values():
+    l,b=map(int,input("enter length and breadth of rectangle:").split())
+    return l,b
+def Caluclate_area(l,b):
+    area=l*b
+    return area
+def display(area):
+    print("AREA OF RECTANGLE IS :",area)
+main()

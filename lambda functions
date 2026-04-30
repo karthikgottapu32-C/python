@@ -1,0 +1,21 @@
+a,b=map(int,(input("enter two numbers:").split()))
+add=lambda a,b:a+b
+square=lambda a:a*a
+cube=lambda b:b*b*b
+print("SUM IS :",add(a,b))
+print("SQUARE OF A IS :",square(a))
+print("CUBE OF B IS :",cube(b))
+even_odd=lambda a:"even" if a%2==0 else "odd"
+print("A NUMBER IS :",even_odd(a))
+list1=[2,3,4,5,6,7,8]
+adding=list(map(lambda x:x+5,list1))
+print("LIST AFTER ADDING 5 TO EACH ELEMENT IS",adding)
+x=[1,2,3,4,5]
+y=[6,7,8,9,10]
+multiple=list(map(lambda x,y:x*y,x,y))
+print("MULTIPLICATION OF TWO LISTS IS ",multiple)
+l=[2,4,6,7,9,11,24,25]
+even=list(filter(lambda x:x%2==0,l))
+print("EVEN NUMBERS IN THE LIST ARE",even)
+odd=list(filter (lambda x:x%2!=0,l))
+print("ODD NUMBERS IN THE LIST ARE ",odd)                                                                                   

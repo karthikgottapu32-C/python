@@ -1,0 +1,17 @@
+a="python programming"
+print(a.lower())
+print(a.upper())
+print(a.title())
+print(a.capitalize())
+print(a.isdigit())
+print(a.isalpha())
+print(a.isalnum())
+print(a.index('m'))
+print(a.count('r'))
+print(a.split())
+print(a.strip())
+print(a.lstrip())
+b="     king"
+print(b)
+print(b.lstrip())
+print(a.replace("py","hacka"))
